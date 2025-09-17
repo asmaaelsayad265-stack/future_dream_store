@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Future Dream - متجر موبايلات</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Future Dream</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="#products">المنتجات</a></li>
+                <li><a href="#contact">تواصل معنا</a></li>
+                <li><a href="#cart">السلة (<span id="cart-count">0</span>)</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero-section">
+        <h1>حيث تلتقي التكنولوجيا بأحلامك</h1>
+        <p>اكتشف أحدث الموبايلات بأسعار لا تقاوم.</p>
+        <a href="#products" class="btn">تصفح المنتجات</a>
+    </section>
+
+    <section id="products" class="products-section">
+        <h2>أحدث الموبايلات</h2>
+        <div class="product-grid">
+            
+            <div class="product-card" data-id="1" data-name="سامسونج جالاكسي S24 الترا" data-price="55000">
+                <img src="images/samsung_s24_ultra.jpg" alt="سامسونج جالاكسي S24 الترا">
+                <h3>سامسونج جالاكسي S24 الترا</h3>
+                <p class="price">55,000 جنيه</p>
+                <button class="btn-add-to-cart">أضف للسلة</button>
+            </div>
+
+            <div class="product-card" data-id="2" data-name="آيفون 15 برو ماكس" data-price="60000">
+                <img src="images/iphone_15_pro_max.jpg" alt="آيفون 15 برو ماكس">
+                <h3>آيفون 15 برو ماكس</h3>
+                <p class="price">60,000 جنيه</p>
+                <button class="btn-add-to-cart">أضف للسلة</button>
+            </div>
+
+            <div class="product-card" data-id="3" data-name="شاومي 14 الترا" data-price="42000">
+                <img src="images/xiaomi_14_ultra.jpg" alt="شاومي 14 الترا">
+                <h3>شاومي 14 الترا</h3>
+                <p class="price">42,000 جنيه</p>
+                <button class="btn-add-to-cart">أضف للسلة</button>
+            </div>
+            
+            <div class="product-card" data-id="4" data-name="هواوي Pura 70 الترا" data-price="45000">
+                <img src="images/huawei_pura_70_ultra.jpg" alt="هواوي Pura 70 الترا">
+                <h3>هواوي Pura 70 الترا</h3>
+                <p class="price">45,000 جنيه</p>
+                <button class="btn-add-to-cart">أضف للسلة</button>
+            </div>
+            
+            <div class="product-card" data-id="5" data-name="جوجل بيكسل 8 برو" data-price="35000">
+                <img src="images/google_pixel_8_pro.jpg" alt="جوجل بيكسل 8 برو">
+                <h3>جوجل بيكسل 8 برو</h3>
+                <p class="price">35,000 جنيه</p>
+                <button class="btn-add-to-cart">أضف للسلة</button>
+            </div>
+            
+            <div class="product-card" data-id="6" data-name="سامسونج جالاكسي A55" data-price="18000">
+                <img src="images/samsung_a55.jpg" alt="سامسونج جالاكسي A55">
+                <h3>سامسونج جالاكسي A55</h3>
+                <p class="price">18,000 جنيه</p>
+                <button class="btn-add-to-cart">أضف للسلة</button>
+            </div>
+
+            <div class="product-card" data-id="7" data-name="أوبو رينو 11" data-price="15000">
+                <img src="images/oppo_reno_11.jpg" alt="أوبو رينو 11">
+                <h3>أوبو رينو 11</h3>
+                <p class="price">15,000 جنيه</p>
+                <button class="btn-add-to-cart">أضف للسلة</button>
+            </div>
+
+            <div class="product-card" data-id="8" data-name="فيفو V30" data-price="13000">
+                <img src="images/vivo_v30.jpg" alt="فيفو V30">
+                <h3>فيفو V30</h3>
+                <p class="price">13,000 جنيه</p>
+                <button class="btn-add-to-cart">أضف للسلة</button>
+            </div>
+
+            <div class="product-card" data-id="9" data-name="سامسونج جالاكسي A15" data-price="6000">
+                <img src="images/samsung_a15.jpg" alt="سامسونج جالاكسي A15">
+                <h3>سامسونج جالاكسي A15</h3>
+                <p class="price">6,000 جنيه</p>
+                <button class="btn-add-to-cart">أضف للسلة</button>
+            </div>
+
+            <div class="product-card" data-id="10" data-name="شاومي ريدمي نوت 13" data-price="9000">
+                <img src="images/redmi_note_13.jpg" alt="شاومي ريدمي نوت 13">
+                <h3>شاومي ريدمي نوت 13</h3>
+                <p class="price">9,000 جنيه</p>
+                <button class="btn-add-to-cart">أضف للسلة</button>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="cart" class="cart-section">
+        <h2>سلة التسوق</h2>
+        <div id="cart-items">
+            <p id="empty-cart-message">سلة التسوق فارغة.</p>
+        </div>
+        <div class="cart-total">
+            <h3>الإجمالي: <span id="cart-total-price">0</span> جنيه</h3>
+            <button id="checkout-btn" class="btn" style="display: none;">إتمام الشراء</button>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <h2>تواصل معنا</h2>
+        <div class="contact-info">
+            <p><strong>العنوان:</strong> سوهاج، شارع عالم التصوير، بجوار مطعم الصديقان</p>
+            <p><strong>الهاتف:</strong> 01044070490 أو 01111349853</p>
+        </div>
+        <form class="contact-form">
+            <input type="text" placeholder="الاسم" required>
+            <input type="email" placeholder="البريد الإلكتروني" required>
+            <textarea placeholder="رسالتك" required></textarea>
+            <button type="submit" class="btn">إرسال</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Future Dream. جميع الحقوق محفوظة.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
